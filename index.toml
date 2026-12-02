@@ -312,8 +312,8 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.6.10.jar"
-hash = "09c8b76ff49c68b1d45a1e869be2a25c4ef42ab0bab4bb3cb912d4027e444d52"
+file = "mods/holymoly-rise-companion-0.6.11.jar"
+hash = "9cbdb88aeaba279c13548cf2ee31455013a02ef7749b3e1b41b50aeddba08daf"
 
 [[files]]
 file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
