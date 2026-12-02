@@ -1,12 +1,12 @@
 name = "HolyMoly World"
 author = "HolyMoly"
-version = "0.5.88"
+version = "0.5.89"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ac50153aa46ceb2529c155132b99566a5a21c333fa7b8aaec71084eb3a28c0d1"
+hash = "8c917edd4e1773e51b74445bc0f5c2e0a4088bc4a0465a9827e52f9a1f25c75d"
 
 [versions]
 minecraft = "1.20.1"
