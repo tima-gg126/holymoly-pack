@@ -243,7 +243,7 @@ preserve = true
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
-hash = "310045a28e4921fdcd32b58842a321b2471d4ca8801309e66a3caae250fa58b7"
+hash = "cd8f809dfa4adc0ae15da8deead0e8ff6bc04eb4a04bddaab009b90c49942278"
 preserve = true
 
 [[files]]
@@ -302,8 +302,8 @@ hash = "94e7e19cc582b40128f84014578afb71307c395837a59318be2da85ab96453f4"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.5.76.jar"
-hash = "3de925c4ed804661c377efc467e06886cd9b1c573b00a67b21388de74c0eec81"
+file = "mods/holymoly-rise-companion-0.5.77.jar"
+hash = "134e5be050aca2e4786ed76321229487d938f91bf82442ea37d8dc85e82f11a7"
 
 [[files]]
 file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
