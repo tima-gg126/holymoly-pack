@@ -1,0 +1,13 @@
+name = "epicclassmod-3.0.2"
+filename = "epicclassmod-3.0.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9506/648/epicclassmod-3.0.2.jar"
+hash-format = "sha1"
+hash = "584de6310d9fa45eb99f18ff26d85210a6eb981f"
+
+[update]
+[update.curseforge]
+file-id = 9506648
+project-id = 1349882

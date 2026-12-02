@@ -1,0 +1,74 @@
+# 초보자 가이드 — 쪽마다 큰 그림 하나와 설명이 나와요. [[page]] 를 위에서부터 차례로 보여 주고, 쪽은 마음대로 늘리거나 줄여도 돼요.
+#   image  그림. 이 폴더에 넣은 PNG 파일 이름(예: "my_page.png")이나 리소스 위치(예: "epicclassmod:textures/gui/guide/page_1.png").
+#          16:9 틀에 꽉 차게 맞추고, 넘치는 쪽은 가운데를 기준으로 잘라요. 게임 스크린샷(F2)을 그대로 넣으면 딱 맞아요.
+#   title  제목 한 줄(빼도 돼요).
+#   text   설명. 길면 알아서 줄이 바뀌어요. §6 같은 색 코드를 쓸 수 있어요.
+#   언어마다 따로 쓰려면 text.ko_kr = "…", text.en_us = "…" 처럼 쓰세요. 지금 언어가 없으면 en_us 를 보여 줘요.
+#   모든 언어에 같은 글을 쓰려면 text = "…" 처럼 한 번만 쓰면 돼요. image 도 언어마다 따로 쓸 수 있어요.
+# 고친 뒤 가이드를 다시 열면 바로 보여요. 이 파일을 지우면 기본 가이드로 다시 만들어져요.
+#
+# Beginner's guide. Each page shows one big picture and its text, in order from the top. Add or remove pages freely.
+#   image  A PNG file name in this folder (e.g. "my_page.png") or a resource location
+#          (e.g. "epicclassmod:textures/gui/guide/page_1.png"). It fills a 16:9 frame, cropped from the centre.
+#          A game screenshot (F2) fits as it is.
+#   title  A one-line heading (optional).
+#   text   The description. Long text wraps on its own. Colour codes such as §6 work.
+#   For each language write text.en_us = "…", text.ko_kr = "…" (current language, else en_us),
+#   or a single text = "…" for every language. image can differ per language, too.
+# Reopen the guide to see your changes. Delete this file to get the default guide back.
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_1.png"
+title.ko_kr = "프로필 책 — [M] 키"
+title.en_us = "Profile Book — [M]"
+text.ko_kr = "이 책엔 용사님의 모든 게 담겨요. 레벨과 스탯, 퀘스트, 지도, 스킬까지요. 언제든 §6[M]§r을 눌러 펼쳐 보세요."
+text.en_us = "This book holds everything about you, hero: your level and stats, quests, map and skills. Open it any time with §6[M]§r."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_2.png"
+title.ko_kr = "레벨과 스탯"
+title.en_us = "Levels and Stats"
+text.ko_kr = "괴물을 쓰러뜨리거나 퀘스트를 마치면 레벨이 올라요. 그때 생기는 §6스탯 포인트§r는 §6+§r 버튼으로 원하는 힘에 나눠 주세요. 최대 체력은 메인 퀘스트를 마칠 때만 늘어나요."
+text.en_us = "Defeat monsters or finish quests and your level rises. Spend the §6stat points§r you gain with the §6+§r buttons. Your max health only grows when you finish main quests."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_3.png"
+title.ko_kr = "스킬 배우기"
+title.en_us = "Learning Skills"
+text.ko_kr = "스킬은 마법책으로 익혀요. 책을 우클릭하기만 하면 돼요. 마법책은 괴물이 떨어뜨리기도 하고, 보물 상자나 제 부탁의 보상으로도 얻을 수 있어요."
+text.en_us = "Skills are learned from spell books. Just right-click one. Monsters sometimes drop them, and you'll find them in treasure chests and as rewards for my requests."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_4.png"
+title.ko_kr = "스킬 장착 — 용사의 석상"
+title.en_us = "Equipping Skills — Hero's Statue"
+text.ko_kr = "마을마다 §6용사의 석상§r이 서 있어요. 우클릭하면 스킬 화면이 열리니, 배운 스킬을 화면 아래 핫바 윗줄로 끌어다 놓으세요."
+text.en_us = "Every village has a §6Hero's Statue§r. Right-click it to open the skill screen, then drag the skills you've learned onto the upper row of your hotbar."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_5.png"
+title.ko_kr = "스킬 키 정하기"
+title.en_us = "Setting Skill Keys"
+text.ko_kr = "처음엔 스킬 칸에 키가 없어요. §6설정 → 조작 → 키 지정 → 스킬 핫바§r에서 칸마다 키를 정해 주세요. 마우스 버튼도 돼요."
+text.en_us = "Skill slots start without keys. Set one for each slot under §6Options → Controls → Key Binds → Skill Hotbar§r. Mouse buttons work too."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_6.png"
+title.ko_kr = "메인 퀘스트"
+title.en_us = "Main Quests"
+text.ko_kr = "제 부탁은 §6[M] → 퀘스트§r에 하나씩 적어 둘게요. 아이템을 모으거나, 괴물을 쓰러뜨리거나, 어딘가를 찾아가 목표를 채우면 [완료]를 눌러 주세요."
+text.en_us = "I'll note my requests in §6[M] → Quests§r, one at a time. Gather items, defeat monsters or find places to fill the goals, then press [Complete]."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_7.png"
+title.ko_kr = "서브퀘스트"
+title.en_us = "Sub Quests"
+text.ko_kr = "마을 사람들 중에도 부탁이 있는 분들이 있어요. 우클릭해서 이야기를 들어 보세요. 한 번에 네 개까지 맡을 수 있어요."
+text.en_us = "Some villagers have favors to ask, too. Right-click them to hear them out. You can take up to four at once."
+
+[[page]]
+image = "epicclassmod:textures/gui/guide/page_8.png"
+title.ko_kr = "직업 퀘스트"
+title.en_us = "Class Quests"
+text.ko_kr = "첫 부탁의 보상인 §6영웅의 길 비록서§r를 펼치면 직업 퀘스트가 시작돼요. 용사님만의 힘과 장비를 얻는 길이에요."
+text.en_us = "Open the §6Tome of the Hero's Path§r, the reward for my first request, to begin your class quests. It's the path to powers and gear all your own."

@@ -1,0 +1,3 @@
+#Show the in-game clock and local weather at the top of the HUD.
+showWorldClock = true
+

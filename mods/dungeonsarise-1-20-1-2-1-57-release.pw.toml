@@ -1,0 +1,13 @@
+name = "DungeonsArise-1.20.1-2.1.57-release"
+filename = "DungeonsArise-1.20.1-2.1.57-release.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/4798/432/DungeonsArise-1.20.1-2.1.57-release.jar"
+hash-format = "sha1"
+hash = "1bc95d13cf8208c5cfe100a001d6b078d15742f7"
+
+[update]
+[update.curseforge]
+file-id = 4798432
+project-id = 442508

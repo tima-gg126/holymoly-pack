@@ -1,0 +1,13 @@
+name = "modernfix-forge-5.27.93+mc1.20.1"
+filename = "modernfix-forge-5.27.93+mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9597/914/modernfix-forge-5.27.93-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "a88e749a40778753fd2f6c649339dc1b6c572e5b"
+
+[update]
+[update.curseforge]
+file-id = 9597914
+project-id = 790626

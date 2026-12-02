@@ -1,0 +1,329 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/cataclysm-client.toml"
+hash = "5e86c85e31fac2d0427f506c5569dac3dc2d5e1f1c4a51d249f373feac89e642"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "ff05ff6bd50062f7f2519f16c50adece732127ccb61a12017b17638a334b5226"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "ebc96c813d601e9c61b6929a8490e71fa990dc64918c19e1f9937bb275510abc"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
+
+[[files]]
+file = "config/easy_npc/pose/humanoid_slim/humanoid_slim_poses.json"
+hash = "392203e8c3a9c652b7e1262c2506e2c604ec979ba5fd60b0f5dcb12a758adc30"
+
+[[files]]
+file = "config/easy_npc/render_entity_type_support.cfg"
+hash = "5b3891afad26f9f7f164f291db8d6f5d3d9692fbe79da984b9f0755805a17fa0"
+
+[[files]]
+file = "config/easy_npc/skin/allay/allay_template.png"
+hash = "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a"
+
+[[files]]
+file = "config/easy_npc/skin/cat/cat_template.png"
+hash = "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364"
+
+[[files]]
+file = "config/easy_npc/skin/chicken/chicken_template.png"
+hash = "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422"
+
+[[files]]
+file = "config/easy_npc/skin/creeper/creeper_template.png"
+hash = "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385"
+
+[[files]]
+file = "config/easy_npc/skin/ender_man/ender_man_template.png"
+hash = "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3"
+
+[[files]]
+file = "config/easy_npc/skin/fairy/fairy_template.png"
+hash = "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb"
+
+[[files]]
+file = "config/easy_npc/skin/fox/fox_template.png"
+hash = "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/humanoid_template.png"
+hash = "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
+hash = "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd"
+
+[[files]]
+file = "config/easy_npc/skin/husk/husk_template.png"
+hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+
+[[files]]
+file = "config/easy_npc/skin/illager/illager_template.png"
+hash = "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c"
+
+[[files]]
+file = "config/easy_npc/skin/iron_golem/iron_golem_template.png"
+hash = "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6"
+
+[[files]]
+file = "config/easy_npc/skin/orc/orc_template.png"
+hash = "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817"
+
+[[files]]
+file = "config/easy_npc/skin/pig/pig_template.png"
+hash = "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a"
+
+[[files]]
+file = "config/easy_npc/skin/piglin/piglin_template.png"
+hash = "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5"
+
+[[files]]
+file = "config/easy_npc/skin/skeleton/skeleton_template.png"
+hash = "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6"
+
+[[files]]
+file = "config/easy_npc/skin/spider/spider_template.png"
+hash = "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e"
+
+[[files]]
+file = "config/easy_npc/skin/stray/stray_template.png"
+hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+
+[[files]]
+file = "config/easy_npc/skin/vex/vex_template.png"
+hash = "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf"
+
+[[files]]
+file = "config/easy_npc/skin/villager/villager_template.png"
+hash = "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c"
+
+[[files]]
+file = "config/easy_npc/skin/villager/villager_without_hat_template.png"
+hash = "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5"
+
+[[files]]
+file = "config/easy_npc/skin/witch/witch_template.png"
+hash = "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722"
+
+[[files]]
+file = "config/easy_npc/skin/wolf/wolf_template.png"
+hash = "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a"
+
+[[files]]
+file = "config/easy_npc/skin/zombie/zombie_template.png"
+hash = "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54"
+
+[[files]]
+file = "config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
+hash = "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516"
+
+[[files]]
+file = "config/easy_npc/spawner_type.cfg"
+hash = "34e31fa49687b52a395060b4f232d64695841d8c1d06c627722e48c89772df24"
+
+[[files]]
+file = "config/easy_npc/user_defined_npcs.json"
+hash = "03ebf1e09c95de7cae601b38688ba89a153812ff1a6cf08bdad27913e977c016"
+
+[[files]]
+file = "config/embeddium-mixins.properties"
+hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
+
+[[files]]
+file = "config/embeddium-options.json"
+hash = "b15d08c16fcfa2e96155147093384d06b31ef19656cdf1d0bca2af11395aae18"
+preserve = true
+
+[[files]]
+file = "config/epicclassmod-client.toml"
+hash = "77e202589997ed48140f661254306af63dd2c46a77375537fd06a31689c69321"
+
+[[files]]
+file = "config/epicclassmod-common.toml"
+hash = "9973f6b5eac2b8363ae7cb5a1daefbca7b27e2170b269df7bf3289b5f774dd0f"
+
+[[files]]
+file = "config/epicclassmod/guide/guide.toml"
+hash = "d0009787eb1d295e968b5f32000007d2474e4a648bd3bf58e8e67b1b31d849c6"
+
+[[files]]
+file = "config/epicfight-client.toml"
+hash = "04179e7444dd784e26c1965152ff0faae785baaab8bed9f46a7a35af4344e124"
+preserve = true
+
+[[files]]
+file = "config/epicfight-common.toml"
+hash = "38b6eabbf557c9089adf939d8303a67f12c98e9c78c01c1265e414b3f8943b6c"
+
+[[files]]
+file = "config/ferritecore-mixin.toml"
+hash = "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
+
+[[files]]
+file = "config/fml.toml"
+hash = "506f0c4c714bf1528d45ab8202f303bde6ba5f9e53778c92a679efbc185afb12"
+
+[[files]]
+file = "config/forge-client.toml"
+hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
+
+[[files]]
+file = "config/holymoly_rise-client.toml"
+hash = "f1f88f90cfb987e1bca7b5438530f05fe1e48ea55f443a792fd7d3557f946b60"
+
+[[files]]
+file = "config/holymoly_rise_client.properties"
+hash = "3c454cbb8dc58538f3abec94ee5ae0d8e2242a51d9ad7587482adcfd3bc15363"
+preserve = true
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0"
+
+[[files]]
+file = "config/obscuria/accents-common.toml"
+hash = "6a01143323a31df33fa8bd2099197555dc40becfcb0bf9a545042c7a2bf8c015"
+
+[[files]]
+file = "config/oculus.properties"
+hash = "739d3f3cf969520b5287950fa72815aca12eb000e8d8694705ac67332202c491"
+preserve = true
+
+[[files]]
+file = "config/voicechat-client.toml"
+hash = "24a7b91377e08d0d8bc2805793c8150d473241aa816cbaa6fca9d254aa537ca5"
+
+[[files]]
+file = "config/voicechat/category-volumes.properties"
+hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+preserve = true
+
+[[files]]
+file = "config/voicechat/translations.properties"
+hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "dfd683f94aee5e72849ad90f7763449884f66d01d90bed13cfef469a95345ad8"
+preserve = true
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "03ea425e453ced0bc5bd983e2094818d5a2f639e9a995cb6458d9c00d77af561"
+
+[[files]]
+file = "config/yacl.json5"
+hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
+
+[[files]]
+file = "mods/accents-forge-1-20-1-1-1-1.pw.toml"
+hash = "4d02ee5dd2ecc64e076fe08b7a3585750cdbbd4c7bf5b6a0af91c5f46d06eee5"
+metafile = true
+
+[[files]]
+file = "mods/curios-forge-5-14-1-1-20-1.pw.toml"
+hash = "7be330e8af52564cd88ab5819aa1a73f4bb731d4b1ff98ebee42e90105b2f6ac"
+metafile = true
+
+[[files]]
+file = "mods/dungeonsarise-1-20-1-2-1-57-release.pw.toml"
+hash = "1082b9821d14a219efc9ceb4134cfc635ab1e8726e994772c94de4a7db9e0c99"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-forge-1-20-1-6-6-1.pw.toml"
+hash = "bbaab322f225ce28c189800d3e76c3e549eb542b55cd7510c54bb63dde26cb7b"
+metafile = true
+
+[[files]]
+file = "mods/embeddium-0-3-31-mc1-20-1.pw.toml"
+hash = "21877e1940e1d707424b7201a3aedf9e848203c867d31ff94b7b5e1ef9c296af"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-20-14-17-mc1-20-1-forge.pw.toml"
+hash = "703260032f4c9a7a16e1e08ca7b0473718a9d979397e94f08a61594d38cb712e"
+metafile = true
+
+[[files]]
+file = "mods/epicclassmod-3-0-2.pw.toml"
+hash = "9258453975c55c953440171dbbb8f64a514ffde908dc3f0d01cb619a6f6beb1b"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6-0-1-forge.pw.toml"
+hash = "080c227712d0a15547a342931f4d7246d09b55398834ffd6cdf43e1c6aff1dd7"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum-5-4-0-1-20-1-forge.pw.toml"
+hash = "ed3af658595b96729905f8945ba454e2c2bf7cc8d5d1bf316ad5efdec67133f7"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-forge-1-20-1-4-8-4.pw.toml"
+hash = "94e7e19cc582b40128f84014578afb71307c395837a59318be2da85ab96453f4"
+metafile = true
+
+[[files]]
+file = "mods/holymoly-rise-companion-0.5.67.jar"
+hash = "653b254434adf65eff75d6e9af50698f6ca5b2262ba0fac3d55247e29737cdf3"
+
+[[files]]
+file = "mods/journeymap-forge-1-20-1-6-0-7.pw.toml"
+hash = "a4358315998f1c7c713f6ac5adcea82fc7839694d808b8b1cfba6b58180bc385"
+metafile = true
+
+[[files]]
+file = "mods/l-enders-cataclysm-3-31.pw.toml"
+hash = "4d5caa051d93f33a617ca2782348a45163f2e129edf2c2aeb69c1e5a6e6a7d8d"
+metafile = true
+
+[[files]]
+file = "mods/lionfishapi-3-0.pw.toml"
+hash = "c84ec29c700d72a70df0dd6f8db5fb582543c5ca335392bebc73b1bf8f861513"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-forge-5-27-93-mc1-20-1.pw.toml"
+hash = "ace618648ea4c4dc6b4e140897371a6b64af2357abedf1c6681625a4484ffda2"
+metafile = true
+
+[[files]]
+file = "mods/oculus-mc1-20-1-1-8-0.pw.toml"
+hash = "0efbc65cd64cc959d73a63c46dfde7950d99426ee97a1c44008536beaf03768f"
+metafile = true
+
+[[files]]
+file = "mods/voicechat-forge-1-20-1-2-6-22.pw.toml"
+hash = "a139ac8b737251b2120334c1d549ea034266ef1a0a4e5ffa746f52d54ddb62ba"
+metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "b69fe2dfd60baa8c058554f505978e6267b72291094e4a6174e7bbdd34de11c2"
+preserve = true
+
+[[files]]
+file = "resourcepacks/HolyMoly-Arise-Korean.zip"
+hash = "dfb87376038ad782f9f206ba161e1323b1f089db8a1a256499c39b1763157688"
+
+[[files]]
+file = "resourcepacks/HolyMoly-Branding.zip"
+hash = "16c32fb1626314dad4779e8988ce0e4a07df967e80e6e484474d3f890b7f29b7"
+
+[[files]]
+file = "shaderpacks/complementaryreimagined-r5-9.pw.toml"
+hash = "ee51910f139b394669a76059efc17a8d35f39a61c8a4fc9998ac32e29ea88481"
+metafile = true

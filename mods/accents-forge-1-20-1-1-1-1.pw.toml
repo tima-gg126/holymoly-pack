@@ -1,0 +1,13 @@
+name = "accents-forge-1.20.1-1.1.1"
+filename = "accents-forge-1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8922/93/accents-forge-1.20.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "71f650730c46e32bcba008536359e008fd7634ea"
+
+[update]
+[update.curseforge]
+file-id = 8922093
+project-id = 1446887

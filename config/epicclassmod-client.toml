@@ -1,0 +1,24 @@
+#Settings file format, used to update old files once. Leave it alone.
+#Range: > 1
+version = 2
+
+#Your own screen settings. The class book's Settings page saves here as you change them.
+[ui]
+	#How much of the window the class book fills: 0.5 = half, 1.0 = edge to edge.
+	#The book always fits inside the window, whatever the GUI scale.
+	#Range: 0.5 ~ 1.0
+	bookSize = 0.8
+	#Show the quest preview on the right side of the screen
+	questPreview = true
+	#Size of the quest preview
+	#Range: 0.6 ~ 2.5
+	questPreviewScale = 1.0
+	#Size of the tracker at the top of the screen
+	#Range: 0.6 ~ 2.5
+	trackerScale = 1.0
+	#Show the party HUD
+	partyHud = true
+	#Size of the party HUD
+	#Range: 0.6 ~ 2.5
+	partyHudScale = 1.0
+

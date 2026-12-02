@@ -1,0 +1,13 @@
+name = "easy_npc-forge-1.20.1-6.6.1"
+filename = "easy_npc-forge-1.20.1-6.6.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/7431/844/easy_npc-forge-1.20.1-6.6.1.jar"
+hash-format = "sha1"
+hash = "8071a6bc64db6453c8b6299cb056aaa5f3f4c672"
+
+[update]
+[update.curseforge]
+file-id = 7431844
+project-id = 1308987

@@ -1,0 +1,13 @@
+name = "ComplementaryReimagined_r5.9"
+filename = "ComplementaryReimagined_r5.9.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8791/766/ComplementaryReimagined_r5.9.zip"
+hash-format = "sha1"
+hash = "90c08f60ac5db0ef07bc029452b8cd4cdd26ee1a"
+
+[update]
+[update.curseforge]
+file-id = 8791766
+project-id = 627557
