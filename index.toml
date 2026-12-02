@@ -351,6 +351,11 @@ hash = "c84ec29c700d72a70df0dd6f8db5fb582543c5ca335392bebc73b1bf8f861513"
 metafile = true
 
 [[files]]
+file = "mods/lootr-forge-1-20-0-7-35-94.pw.toml"
+hash = "31d41813e167f45cb06b496c8e72742829fa1d25c98ad9ae9136c99f2ad1b3e0"
+metafile = true
+
+[[files]]
 file = "mods/mezz-config-1-20-1-forge-0-7-1.pw.toml"
 hash = "703c8ee6f3eee7615b0f0638b53e3be0cfc9c3bbd157486cde3eebd9a12ad74c"
 metafile = true
