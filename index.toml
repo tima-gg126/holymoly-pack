@@ -297,8 +297,8 @@ hash = "94e7e19cc582b40128f84014578afb71307c395837a59318be2da85ab96453f4"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.5.72.jar"
-hash = "9c9bd6ef7dd09fedac0360c32c4a4c76364b87c91bb4bf65154e947c9d336d47"
+file = "mods/holymoly-rise-companion-0.5.73.jar"
+hash = "677719f65fec2dc6062a9a815d4dd99c243f3c1abf7034c82aad5c9717719cbc"
 
 [[files]]
 file = "mods/journeymap-forge-1-20-1-6-0-7.pw.toml"
