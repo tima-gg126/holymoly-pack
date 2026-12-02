@@ -297,12 +297,27 @@ hash = "94e7e19cc582b40128f84014578afb71307c395837a59318be2da85ab96453f4"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.5.74.jar"
-hash = "e1813c28688ac80f88963cce74bc592b25552e859d5c6842959999a372984759"
+file = "mods/holymoly-rise-companion-0.5.75.jar"
+hash = "e7ac58ad09fd3b6c5b2c50431adf47a637e3210d91bb3a85c6c194b37723b71a"
+
+[[files]]
+file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
+hash = "121512734b3f082fdfe8ba59c175379afd326cc0c79017a213b8c1d215732259"
+metafile = true
+
+[[files]]
+file = "mods/jei-1-20-1-forge-15-75-0-244.pw.toml"
+hash = "74f701b4bb754b690e0aa5521caa0a84f0234f58a844ab676036dea0839a30fc"
+metafile = true
 
 [[files]]
 file = "mods/journeymap-forge-1-20-1-6-0-7.pw.toml"
 hash = "a4358315998f1c7c713f6ac5adcea82fc7839694d808b8b1cfba6b58180bc385"
+metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-4-12-0-all.pw.toml"
+hash = "a02516a25d307ce1c738108a5e5b18f198388115e826d1f1ed8053ada79aa640"
 metafile = true
 
 [[files]]
@@ -311,8 +326,18 @@ hash = "4d5caa051d93f33a617ca2782348a45163f2e129edf2c2aeb69c1e5a6e6a7d8d"
 metafile = true
 
 [[files]]
+file = "mods/libipn-forge-1-20-4-0-2.pw.toml"
+hash = "2a27eb04855324ee2f491fb9063771bbd9e7877efa3e2be3d7fbb0afa9c9a33e"
+metafile = true
+
+[[files]]
 file = "mods/lionfishapi-3-0.pw.toml"
 hash = "c84ec29c700d72a70df0dd6f8db5fb582543c5ca335392bebc73b1bf8f861513"
+metafile = true
+
+[[files]]
+file = "mods/mezz-config-1-20-1-forge-0-7-1.pw.toml"
+hash = "703c8ee6f3eee7615b0f0638b53e3be0cfc9c3bbd157486cde3eebd9a12ad74c"
 metafile = true
 
 [[files]]
@@ -326,13 +351,23 @@ hash = "0efbc65cd64cc959d73a63c46dfde7950d99426ee97a1c44008536beaf03768f"
 metafile = true
 
 [[files]]
+file = "mods/sophisticatedbackpacks-1-20-1-3-26-22-2264.pw.toml"
+hash = "decb59053a295204cf658286dd4b39cc6950c340632778ddc923977242ce1c99"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1-20-1-1-5-42-2509.pw.toml"
+hash = "d90889e8111a6f39731ebc1992e78c2562c8c532768607557e7023b1819d31e1"
+metafile = true
+
+[[files]]
 file = "mods/voicechat-forge-1-20-1-2-6-22.pw.toml"
 hash = "a139ac8b737251b2120334c1d549ea034266ef1a0a4e5ffa746f52d54ddb62ba"
 metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "cde256e0a329a8f26fbb32e73904ea9f6c993ae21527350c956d1b02a790109c"
+hash = "0edba7b95fbedc5753df10b10297bb23d1cb760e0a28d5b48fc8f6aa9d927afa"
 preserve = true
 
 [[files]]
