@@ -184,6 +184,11 @@ hash = "3c454cbb8dc58538f3abec94ee5ae0d8e2242a51d9ad7587482adcfd3bc15363"
 preserve = true
 
 [[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "ff23e5353f991c610c8e88ab20064991e33f8ce0144da630f9a93f0647e1f158"
+preserve = true
+
+[[files]]
 file = "config/modernfix-common.toml"
 hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
 
@@ -297,8 +302,8 @@ hash = "94e7e19cc582b40128f84014578afb71307c395837a59318be2da85ab96453f4"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.5.75.jar"
-hash = "e7ac58ad09fd3b6c5b2c50431adf47a637e3210d91bb3a85c6c194b37723b71a"
+file = "mods/holymoly-rise-companion-0.5.76.jar"
+hash = "3de925c4ed804661c377efc467e06886cd9b1c573b00a67b21388de74c0eec81"
 
 [[files]]
 file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
@@ -367,7 +372,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "0edba7b95fbedc5753df10b10297bb23d1cb760e0a28d5b48fc8f6aa9d927afa"
+hash = "b7ad8ce06a6c459f60685cffa316d84179adca7fe6fc15d96013b3b889bfd9f3"
 preserve = true
 
 [[files]]
