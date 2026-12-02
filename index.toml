@@ -227,6 +227,26 @@ file = "config/yacl.json5"
 hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
 
 [[files]]
+file = "journeymap/config/6.0/journeymap.core.config"
+hash = "6c11bca3644c1e040f47a2ac8c5bcfd52c6c487358a82b90bfdcedca66b05bc3"
+preserve = true
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.fullmap.config"
+hash = "b1b6407e07dfb2f9229f30bc7a2619a3550ba58a57fcacc8746c8b2d180f36a5"
+preserve = true
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.minimap.config"
+hash = "310045a28e4921fdcd32b58842a321b2471d4ca8801309e66a3caae250fa58b7"
+preserve = true
+
+[[files]]
+file = "journeymap/config/6.0/journeymap.waypoint.config"
+hash = "7c3a9e17d19db6adee3a4b75685c6a4eca007b94f3cebbe40b50d0245c70aadc"
+preserve = true
+
+[[files]]
 file = "mods/accents-forge-1-20-1-1-1-1.pw.toml"
 hash = "4d02ee5dd2ecc64e076fe08b7a3585750cdbbd4c7bf5b6a0af91c5f46d06eee5"
 metafile = true
@@ -312,7 +332,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b69fe2dfd60baa8c058554f505978e6267b72291094e4a6174e7bbdd34de11c2"
+hash = "cde256e0a329a8f26fbb32e73904ea9f6c993ae21527350c956d1b02a790109c"
 preserve = true
 
 [[files]]
@@ -322,6 +342,11 @@ hash = "dfb87376038ad782f9f206ba161e1323b1f089db8a1a256499c39b1763157688"
 [[files]]
 file = "resourcepacks/HolyMoly-Branding.zip"
 hash = "16c32fb1626314dad4779e8988ce0e4a07df967e80e6e484474d3f890b7f29b7"
+
+[[files]]
+file = "servers.dat"
+hash = "b318b01d34891dc3b650fbecb8aa5136c58496d47006cc449adf835742664da7"
+preserve = true
 
 [[files]]
 file = "shaderpacks/complementaryreimagined-r5-9.pw.toml"
