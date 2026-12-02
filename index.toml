@@ -185,6 +185,11 @@ preserve = true
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "307de3feda64760a48254f122e36242ef8bd0d9511bdf6ef658d6caa53ea2813"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json.bak-1203"
 hash = "ff23e5353f991c610c8e88ab20064991e33f8ce0144da630f9a93f0647e1f158"
 preserve = true
 
@@ -312,8 +317,8 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.6.11.jar"
-hash = "9cbdb88aeaba279c13548cf2ee31455013a02ef7749b3e1b41b50aeddba08daf"
+file = "mods/holymoly-rise-companion-0.6.12.jar"
+hash = "c214c3aecf11d232849872697810591a5e1d01bdc04a6aefe1d3c23b4374ff7f"
 
 [[files]]
 file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
