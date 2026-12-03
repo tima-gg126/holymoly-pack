@@ -262,8 +262,28 @@ hash = "4d02ee5dd2ecc64e076fe08b7a3585750cdbbd4c7bf5b6a0af91c5f46d06eee5"
 metafile = true
 
 [[files]]
+file = "mods/alexs-mobs.pw.toml"
+hash = "a74a086ad54273cbf13e0b1ea9baaf4701e270f5196e6560df440b0e99ba7785"
+metafile = true
+
+[[files]]
 file = "mods/architectury-9-2-14-forge.pw.toml"
 hash = "04dd12c12e66b15b8f26cd3a7d8eea15506c883015aa624204a7e86c1c6097db"
+metafile = true
+
+[[files]]
+file = "mods/blueprint.pw.toml"
+hash = "9e97a94d435061329c6e454566e3411b341353944201f0e136f02a8c1749882f"
+metafile = true
+
+[[files]]
+file = "mods/bossesrise.pw.toml"
+hash = "28e81a2485ca2a0216f5a87f9641452a6020f1795df7f5b32f8e134c4e364870"
+metafile = true
+
+[[files]]
+file = "mods/citadel.pw.toml"
+hash = "2683c37a0d4fa675ffe03c426598bc48a7cbf90165c8c83b1e3317d823634e60"
 metafile = true
 
 [[files]]
@@ -317,8 +337,13 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.6.46.jar"
-hash = "795b9b91fc5e95c1ec523d8e0dcb9a406e2ac717e069e93f1c84496d23a3b002"
+file = "mods/holymoly-rise-companion-0.6.49.jar"
+hash = "d07ca5b57e297373273f265bf31377c716d4f22ad4597a273fed9121f66430e3"
+
+[[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "f9535353e194c720e2572a81c86d7ffa3af48b6d80444efa699fae7fd6a99ac7"
+metafile = true
 
 [[files]]
 file = "mods/inventoryprofilesnext-forge-1-20-1-10-20.pw.toml"
@@ -371,8 +396,28 @@ hash = "ace618648ea4c4dc6b4e140897371a6b64af2357abedf1c6681625a4484ffda2"
 metafile = true
 
 [[files]]
+file = "mods/mowzies-mobs.pw.toml"
+hash = "60734a2c4f4e766bff59f959102d0b6fbe9c7a4ab7d346f8a6f622a9014210f1"
+metafile = true
+
+[[files]]
+file = "mods/mutant-monsters.pw.toml"
+hash = "458c58390b892d1b4fbbd3935b4d05a7b93aa9c7f2f1a61cb8ae34525000995e"
+metafile = true
+
+[[files]]
 file = "mods/oculus-mc1-20-1-1-8-0.pw.toml"
 hash = "0efbc65cd64cc959d73a63c46dfde7950d99426ee97a1c44008536beaf03768f"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "01718740dcbc93243cf97a50967fbd8df4e37270c76c0b45d1a42d8510f95916"
+metafile = true
+
+[[files]]
+file = "mods/savage-and-ravage.pw.toml"
+hash = "860909cca85ed6ced68a70caad8144cf589170d3bd6cfeceac5ed778dfdeb4b9"
 metafile = true
 
 [[files]]
