@@ -238,7 +238,7 @@ hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.core.config"
-hash = "6c11bca3644c1e040f47a2ac8c5bcfd52c6c487358a82b90bfdcedca66b05bc3"
+hash = "72a06aa7b613c9f4fc8b88795395d3dc4a088748485ccacce0cddb3b3e9de96b"
 preserve = true
 
 [[files]]
@@ -337,8 +337,8 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-0.6.50.jar"
-hash = "43b632da07b8cfa13aece647b238f24eef84f2096a29539db6e988d2549f599c"
+file = "mods/holymoly-rise-companion-0.6.51.jar"
+hash = "b4594d63972a2d109413c1266c0c64c738930e5ca5b9e8f481ed79ee87631532"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
