@@ -1,0 +1,8 @@
+name = "diegesis-forge-1.20.1-1.0.0-beta.21"
+filename = "diegesis-forge-1.20.1-1.0.0-beta.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pyljrXOa/versions/40kmjYC9/diegesis-forge-1.20.1-1.0.0-beta.21.jar"
+hash-format = "sha1"
+hash = "50f9860ff5942a36905fedd39ae4dabecf60d71b"

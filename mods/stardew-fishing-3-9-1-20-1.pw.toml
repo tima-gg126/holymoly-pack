@@ -1,0 +1,8 @@
+name = "stardew_fishing-3.9-1.20.1"
+filename = "stardew_fishing-3.9-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Rw1Ylmn4/versions/yE0jg55A/stardew_fishing-3.9-1.20.1.jar"
+hash-format = "sha1"
+hash = "02299630ec0e3d043460ac25b5a003e640d3b515"

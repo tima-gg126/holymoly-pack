@@ -1,0 +1,8 @@
+name = "quality_food-1.20.1-2.5.0-all"
+filename = "quality_food-1.20.1-2.5.0-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ahdn1OE0/versions/co59aDRX/quality_food-1.20.1-2.5.0-all.jar"
+hash-format = "sha1"
+hash = "ba9e6a19c6b92e284b53fafb859ca45039038d95"

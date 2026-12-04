@@ -1,0 +1,8 @@
+name = "handson_delight-forge-1.20.1-1.7.1"
+filename = "handson_delight-forge-1.20.1-1.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/TkKtCCCY/handson_delight-forge-1.20.1-1.7.1.jar"
+hash-format = "sha1"
+hash = "2962f8afb818da3b5cdade43ca8439fb5edc7ecb"
