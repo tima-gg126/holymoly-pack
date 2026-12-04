@@ -302,6 +302,11 @@ hash = "bbaab322f225ce28c189800d3e76c3e549eb542b55cd7510c54bb63dde26cb7b"
 metafile = true
 
 [[files]]
+file = "mods/effortlessbuilding-1-20-1-3-11.pw.toml"
+hash = "56deaf800708d0823cad2b91152fb5814ec72ab703a4dbd5946929e62e37d4f7"
+metafile = true
+
+[[files]]
 file = "mods/embeddium-0-3-31-mc1-20-1.pw.toml"
 hash = "21877e1940e1d707424b7201a3aedf9e848203c867d31ff94b7b5e1ef9c296af"
 metafile = true
@@ -338,7 +343,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-0.6.80.jar"
-hash = "45c51250798c27103bf1f906efbe305488515fdd4d93531129d2f38380a5b7dc"
+hash = "4ff0dc2c9abe9c85c1291ba1ae5a6cbdc5de49b49af1e92d7621fda0bbcf7775"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
