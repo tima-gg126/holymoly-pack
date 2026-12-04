@@ -353,7 +353,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-0.6.80.jar"
-hash = "8cc6894e254776c503d6f2d0a824979bc97bd9cb38558535f1f66ae6a2dedfd5"
+hash = "b485a6e7a116f35e8c5272b81e54c0067fdddb28015bad97f7a20e9f03db611f"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
