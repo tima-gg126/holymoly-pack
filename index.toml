@@ -353,7 +353,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-0.6.80.jar"
-hash = "70dd33fe03645283867be44a396734c4e079fd21bfc8c7db039394ca179792b3"
+hash = "a9848fa820f6d3c27553303a36da5c1b85eafca71ab1a8a7edb1b5dbfac4273b"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -423,11 +423,6 @@ metafile = true
 [[files]]
 file = "mods/oculus-mc1-20-1-1-8-0.pw.toml"
 hash = "0efbc65cd64cc959d73a63c46dfde7950d99426ee97a1c44008536beaf03768f"
-metafile = true
-
-[[files]]
-file = "mods/ore-vein-miner-7-01r.pw.toml"
-hash = "1bd22e8320d79e5958dcdb9e6b4fa589cbd62051f7bff46a8357668798190d4f"
 metafile = true
 
 [[files]]
