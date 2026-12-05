@@ -216,7 +216,7 @@ hash = "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
 
 [[files]]
 file = "config/fml.toml"
-hash = "506f0c4c714bf1528d45ab8202f303bde6ba5f9e53778c92a679efbc185afb12"
+hash = "55fe61c3371dc94088a97a8b7badfbd4d2db4cd543e2d6799251dfc6bce38baa"
 
 [[files]]
 file = "config/forge-client.toml"
