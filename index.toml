@@ -150,8 +150,56 @@ file = "config/epicclassmod-common.toml"
 hash = "9973f6b5eac2b8363ae7cb5a1daefbca7b27e2170b269df7bf3289b5f774dd0f"
 
 [[files]]
+file = "config/epicclassmod/guide/battle.png"
+hash = "2dec0038288bca09824727a7133a458736c58031a69f1f14616cc257b1c7786e"
+
+[[files]]
+file = "config/epicclassmod/guide/class_quest.png"
+hash = "881181f9394c12bceb23a461ac7e275244d2f03cac33d54a9cf819fd9877098e"
+
+[[files]]
 file = "config/epicclassmod/guide/guide.toml"
-hash = "d0009787eb1d295e968b5f32000007d2474e4a648bd3bf58e8e67b1b31d849c6"
+hash = "ffa5d30951fc0cd39c6fcc6d7ce40d6f7ea1c2705d6bffb4b6917f4865880510"
+
+[[files]]
+file = "config/epicclassmod/guide/journal.png"
+hash = "f424109f1745c13ce2366acb2180ad9cad2b520d997212878c0c128f4d09c699"
+
+[[files]]
+file = "config/epicclassmod/guide/menu.png"
+hash = "64531498894172a59eedad0d2f8b2512fbe22a827cc7d954b9492c1956ca2d8b"
+
+[[files]]
+file = "config/epicclassmod/guide/party.png"
+hash = "29f7570463fbe50fdb590d2c7c9a0f688337aeea6165639ce66c89c86e4a0c38"
+
+[[files]]
+file = "config/epicclassmod/guide/quests.png"
+hash = "e0967856a1daecfd62dfb88a5e553d34aa8551680d70bcbf99cbe623ca389955"
+
+[[files]]
+file = "config/epicclassmod/guide/skill_book.png"
+hash = "92725f117afe557152395d3f0a8067ec851083c8acc879e9a59154f2d3cfbb87"
+
+[[files]]
+file = "config/epicclassmod/guide/skill_slots.png"
+hash = "8c73db0d3ade5242aced84a383a6a340a62c3f9c6ec07ddf3998ff87e4f69bf2"
+
+[[files]]
+file = "config/epicclassmod/guide/stats.png"
+hash = "2ca7c9579b9d64cd73327b1e773f62a82e5a0f8369b6f5acf4ead00ce9e97ccd"
+
+[[files]]
+file = "config/epicclassmod/guide/stone.png"
+hash = "4ec86ed3169c71e6c28a724c9f4a5d7077ab22bb6a1af900b06e5c3b9249cc7e"
+
+[[files]]
+file = "config/epicclassmod/guide/sub_quest.png"
+hash = "cab8d323c0d21a26933f072fc6ccd7ff65429c211995dce271f16f220b79c682"
+
+[[files]]
+file = "config/epicclassmod/guide/town.png"
+hash = "9bd323f6bda3d55dea57ff91219ac04e73abf5835ecb077b58fe58fe46b968e4"
 
 [[files]]
 file = "config/epicfight-client.toml"
@@ -272,6 +320,11 @@ hash = "04dd12c12e66b15b8f26cd3a7d8eea15506c883015aa624204a7e86c1c6097db"
 metafile = true
 
 [[files]]
+file = "mods/bendy-lib-forge-4-0-0.pw.toml"
+hash = "13d0d25c0516ec79cb1e57dc547b0212edb170c7217e092e9a6c731856beffc0"
+metafile = true
+
+[[files]]
 file = "mods/blueprint.pw.toml"
 hash = "9e97a94d435061329c6e454566e3411b341353944201f0e136f02a8c1749882f"
 metafile = true
@@ -309,6 +362,11 @@ metafile = true
 [[files]]
 file = "mods/embeddium-0-3-31-mc1-20-1.pw.toml"
 hash = "21877e1940e1d707424b7201a3aedf9e848203c867d31ff94b7b5e1ef9c296af"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft-for-mc1-20-1-2-2-7-b-build-50-forge.pw.toml"
+hash = "7f3a1e2a6e67f8b100b834db00fecadb3727a34f14c5715342c363701a390a58"
 metafile = true
 
 [[files]]
@@ -353,7 +411,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-1.0.1.jar"
-hash = "e31f338b2e49aafb65fa7043f680aaf00e2519b1b949f571850c305ba2c2412e"
+hash = "b87215e53c73158c300b0d105e96c0bb71fb88a01ee2be3682a41ca8c1f7cbc3"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -423,6 +481,11 @@ metafile = true
 [[files]]
 file = "mods/oculus-mc1-20-1-1-8-0.pw.toml"
 hash = "0efbc65cd64cc959d73a63c46dfde7950d99426ee97a1c44008536beaf03768f"
+metafile = true
+
+[[files]]
+file = "mods/player-animation-lib-forge-1-0-2-rc1-1-20.pw.toml"
+hash = "04cad34ed1f8499ab17e78352abe3a83cc0c2fca176ac103193057c8cf1833e1"
 metafile = true
 
 [[files]]

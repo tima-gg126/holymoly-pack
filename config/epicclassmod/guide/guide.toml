@@ -1,74 +1,88 @@
-# 초보자 가이드 — 쪽마다 큰 그림 하나와 설명이 나와요. [[page]] 를 위에서부터 차례로 보여 주고, 쪽은 마음대로 늘리거나 줄여도 돼요.
-#   image  그림. 이 폴더에 넣은 PNG 파일 이름(예: "my_page.png")이나 리소스 위치(예: "epicclassmod:textures/gui/guide/page_1.png").
-#          16:9 틀에 꽉 차게 맞추고, 넘치는 쪽은 가운데를 기준으로 잘라요. 게임 스크린샷(F2)을 그대로 넣으면 딱 맞아요.
-#   title  제목 한 줄(빼도 돼요).
-#   text   설명. 길면 알아서 줄이 바뀌어요. §6 같은 색 코드를 쓸 수 있어요.
-#   언어마다 따로 쓰려면 text.ko_kr = "…", text.en_us = "…" 처럼 쓰세요. 지금 언어가 없으면 en_us 를 보여 줘요.
-#   모든 언어에 같은 글을 쓰려면 text = "…" 처럼 한 번만 쓰면 돼요. image 도 언어마다 따로 쓸 수 있어요.
-# 고친 뒤 가이드를 다시 열면 바로 보여요. 이 파일을 지우면 기본 가이드로 다시 만들어져요.
-#
-# Beginner's guide. Each page shows one big picture and its text, in order from the top. Add or remove pages freely.
-#   image  A PNG file name in this folder (e.g. "my_page.png") or a resource location
-#          (e.g. "epicclassmod:textures/gui/guide/page_1.png"). It fills a 16:9 frame, cropped from the centre.
-#          A game screenshot (F2) fits as it is.
-#   title  A one-line heading (optional).
-#   text   The description. Long text wraps on its own. Colour codes such as §6 work.
-#   For each language write text.en_us = "…", text.ko_kr = "…" (current language, else en_us),
-#   or a single text = "…" for every language. image can differ per language, too.
-# Reopen the guide to see your changes. Delete this file to get the default guide back.
+# 홀리몰리 월드 초보자 가이드 (1.0.1, 2026-12-06) — 쪽마다 큰 그림 하나와 설명이 나와요.
+# 이 파일과 그림은 런처가 업데이트 때마다 새로 받아 덮어써요. 고치려면 work/holymoly/tutorial/ 의 원본을 고치세요.
+#   image  그림. 이 폴더의 PNG 파일 이름이나 리소스 위치. 16:9 틀에 맞추고 넘치는 쪽은 가운데 기준으로 잘라요.
+#   title  제목 한 줄.   text  설명(§6 같은 색 코드 사용 가능).   언어별: text.ko_kr / text.en_us
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_1.png"
-title.ko_kr = "프로필 책 — [M] 키"
-title.en_us = "Profile Book — [M]"
-text.ko_kr = "이 책엔 용사님의 모든 게 담겨요. 레벨과 스탯, 퀘스트, 지도, 스킬까지요. 언제든 §6[M]§r을 눌러 펼쳐 보세요."
-text.en_us = "This book holds everything about you, hero: your level and stats, quests, map and skills. Open it any time with §6[M]§r."
+image = "menu.png"
+title.ko_kr = "메뉴와 단축키 — [F9]"
+title.en_us = "Menu and Keys — [F9]"
+text.ko_kr = "§6[F9]§r를 누르면 가방, 클래스, 스킬 배치, 모험 수첩, 지도 같은 모든 창이 한 화면에 모여 있어요. 자주 쓰는 키는 화면 왼쪽 위 §6단축키 안내§r에 늘 보이고, §6[F4]§r로 켜고 끌 수 있어요."
+text.en_us = "Press §6[F9]§r for every window in one place: bag, class, skill slots, journal, map. The keys you use most are listed at the top left; §6[F4]§r shows or hides that list."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_2.png"
-title.ko_kr = "레벨과 스탯"
-title.en_us = "Levels and Stats"
-text.ko_kr = "괴물을 쓰러뜨리거나 퀘스트를 마치면 레벨이 올라요. 그때 생기는 §6스탯 포인트§r는 §6+§r 버튼으로 원하는 힘에 나눠 주세요. 최대 체력은 메인 퀘스트를 마칠 때만 늘어나요."
-text.en_us = "Defeat monsters or finish quests and your level rises. Spend the §6stat points§r you gain with the §6+§r buttons. Your max health only grows when you finish main quests."
+image = "stats.png"
+title.ko_kr = "레벨과 스탯 — [J]"
+title.en_us = "Levels and Stats — [J]"
+text.ko_kr = "몬스터를 쓰러뜨리거나 퀘스트를 마치면 레벨이 올라요. §6[J]§r 클래스 창에서 §6스탯 포인트§r를 §6+§r 버튼으로 원하는 능력에 나눠 주세요. 큰 숫자는 내가 넣은 포인트, 그 아래 작은 글씨는 실제로 오른 효과예요."
+text.en_us = "Defeat monsters or finish quests and your level rises. Open the class window with §6[J]§r and spend your §6stat points§r with the §6+§r buttons. The big number is the points you put in; the small line under it is the effect."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_3.png"
+image = "skill_book.png"
 title.ko_kr = "스킬 배우기"
 title.en_us = "Learning Skills"
-text.ko_kr = "스킬은 마법책으로 익혀요. 책을 우클릭하기만 하면 돼요. 마법책은 괴물이 떨어뜨리기도 하고, 보물 상자나 제 부탁의 보상으로도 얻을 수 있어요."
-text.en_us = "Skills are learned from spell books. Just right-click one. Monsters sometimes drop them, and you'll find them in treasure chests and as rewards for my requests."
+text.ko_kr = "스킬은 §6스킬북§r으로 배워요. 손에 들고 우클릭하면 끝이에요. 스킬북은 몬스터가 떨어뜨리기도 하고, 보물 상자나 퀘스트 보상으로도 얻어요. 이미 배웠거나 내 직업이 쓸 수 없는 책은 우클릭하면 §650몰리§r로 바뀌어요."
+text.en_us = "Skills are learned from §6skill books§r: hold one and right-click. Monsters drop them, and they come from treasure chests and quest rewards. A book you already know or cannot use turns into §650 Molly§r with a right-click."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_4.png"
-title.ko_kr = "스킬 장착 — 용사의 석상"
-title.en_us = "Equipping Skills — Hero's Statue"
-text.ko_kr = "마을마다 §6용사의 석상§r이 서 있어요. 우클릭하면 스킬 화면이 열리니, 배운 스킬을 화면 아래 핫바 윗줄로 끌어다 놓으세요."
-text.en_us = "Every village has a §6Hero's Statue§r. Right-click it to open the skill screen, then drag the skills you've learned onto the upper row of your hotbar."
+image = "skill_slots.png"
+title.ko_kr = "스킬 배치 — [K]"
+title.en_us = "Skill Slots — [K]"
+text.ko_kr = "배운 스킬은 §6[K]§r 스킬 배치 창에서 화면 아래 스킬 칸으로 끌어다 놓으세요. 석상을 찾아갈 필요 없이 어디서든 바꿀 수 있어요. 무기 기술은 §6[L]§r 전투 교본에서 확인해요."
+text.en_us = "Drag the skills you've learned onto the skill slots in the §6[K]§r window - anywhere, no statue needed. Weapon techniques are in the combat manual, §6[L]§r."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_5.png"
-title.ko_kr = "스킬 키 정하기"
-title.en_us = "Setting Skill Keys"
-text.ko_kr = "처음엔 스킬 칸에 키가 없어요. §6설정 → 조작 → 키 지정 → 스킬 핫바§r에서 칸마다 키를 정해 주세요. 마우스 버튼도 돼요."
-text.en_us = "Skill slots start without keys. Set one for each slot under §6Options → Controls → Key Binds → Skill Hotbar§r. Mouse buttons work too."
+image = "battle.png"
+title.ko_kr = "전투 모드와 생활 모드 — [X]"
+title.en_us = "Battle and Life Mode — [X]"
+text.ko_kr = "§6[X]§r로 전투 모드와 생활 모드를 바꿔요. 전투 모드에서는 §6[1]~[7]§r로 스킬을 쓰고, §6[왼쪽 Ctrl]§r로 회피, §6[Q]§r로 대상을 고정해요. 채집·건축·낚시는 생활 모드에서 하세요."
+text.en_us = "§6[X]§r switches between battle and life mode. In battle mode §6[1]-[7]§r use your skills, §6[Left Ctrl]§r dodges and §6[Q]§r locks on. Gather, build and fish in life mode."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_6.png"
+image = "quests.png"
 title.ko_kr = "메인 퀘스트"
 title.en_us = "Main Quests"
-text.ko_kr = "제 부탁은 §6[M] → 퀘스트§r에 하나씩 적어 둘게요. 아이템을 모으거나, 괴물을 쓰러뜨리거나, 어딘가를 찾아가 목표를 채우면 [완료]를 눌러 주세요."
-text.en_us = "I'll note my requests in §6[M] → Quests§r, one at a time. Gather items, defeat monsters or find places to fill the goals, then press [Complete]."
+text.ko_kr = "제 부탁은 §6[J] → 퀘스트§r에 하나씩 적어 둘게요. 아이템을 모으거나, 몬스터를 쓰러뜨리거나, 어딘가를 찾아가 목표를 채우면 [완료]를 눌러 주세요. 파티원이 잡은 몬스터도 함께 세어져요."
+text.en_us = "I'll note my requests in §6[J] → Quests§r, one at a time. Gather items, defeat monsters or find places to fill the goals, then press [Complete]. Monsters your party defeats count for you, too."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_7.png"
-title.ko_kr = "서브퀘스트"
+image = "sub_quest.png"
+title.ko_kr = "서브 퀘스트"
 title.en_us = "Sub Quests"
 text.ko_kr = "마을 사람들 중에도 부탁이 있는 분들이 있어요. 우클릭해서 이야기를 들어 보세요. 한 번에 네 개까지 맡을 수 있어요."
 text.en_us = "Some villagers have favors to ask, too. Right-click them to hear them out. You can take up to four at once."
 
 [[page]]
-image = "epicclassmod:textures/gui/guide/page_8.png"
+image = "class_quest.png"
 title.ko_kr = "직업 퀘스트"
 title.en_us = "Class Quests"
 text.ko_kr = "첫 부탁의 보상인 §6영웅의 길 비록서§r를 펼치면 직업 퀘스트가 시작돼요. 용사님만의 힘과 장비를 얻는 길이에요."
 text.en_us = "Open the §6Tome of the Hero's Path§r, the reward for my first request, to begin your class quests. It's the path to powers and gear all your own."
+
+[[page]]
+image = "stone.png"
+title.ko_kr = "축복석과 던전"
+title.en_us = "Blessing Stones and Dungeons"
+text.ko_kr = "대륙 곳곳에 잠든 §6축복석§r이 있어요. 한 사람이 깨우면 모두에게 열리고, 깨운 축복석끼리는 바로 이동할 수 있어요. 던전은 축복석 근처의 §6상징물§r을 우클릭해서 들어가요. 잡화 상점의 §6탐험가의 눈§r을 던지면 가장 가까운 잠든 축복석 쪽으로 날아가요."
+text.en_us = "§6Blessing stones§r sleep across the continent. Once one player wakes a stone it is open to everyone, and you can travel between woken stones. Enter a dungeon by right-clicking the §6monument§r near its stone. An §6Explorer's Eye§r from the general store flies toward the nearest sleeping stone."
+
+[[page]]
+image = "town.png"
+title.ko_kr = "마을과 몰리 — [Home]"
+title.en_us = "Town and Molly — [Home]"
+text.ko_kr = "§6[Home]§r을 누르면 마을로 돌아가요. 마을에는 전리품을 사 주는 잡화 상점, 장비를 강화하는 대장간, 회복·강화 물약을 파는 물약 상점, 요리·농사·낚시·광부 상인이 있어요. 돈은 §6몰리§r이고, 전리품을 팔거나 퀘스트·출석 주사위로 모아요. 죽어도 가진 물건은 잃지 않아요."
+text.en_us = "§6[Home]§r takes you back to town: a general store that buys your loot, a forge that upgrades gear, a potion shop for healing and buff potions, and cooking, farming, fishing and mining merchants. The currency is §6Molly§r - sell loot, finish quests, roll your daily dice. You keep your items when you die."
+
+[[page]]
+image = "journal.png"
+title.ko_kr = "모험 수첩 — [U]"
+title.en_us = "Journal — [U]"
+text.ko_kr = "§6[U]§r 모험 수첩에는 생활(농사·낚시·요리·채광 레벨), 몬스터와 동물 도감, 칭호, 내 터전이 정리돼 있어요. 생활 레벨이 오르면 수확물에 §6별(등급)§r이 붙어 더 비싸게 팔려요."
+text.en_us = "The journal, §6[U]§r, holds your life skills (farming, fishing, cooking, mining), the monster and animal codex, titles and your homestead. As a life skill rises, what you harvest gets §6stars§r and sells for more."
+
+[[page]]
+image = "party.png"
+title.ko_kr = "파티와 음성 — [P] · [Caps]"
+title.en_us = "Party and Voice — [P] · [Caps]"
+text.ko_kr = "§6[P]§r 파티 창에서 파티를 만들고 초대해요. 파티원은 미니맵 왼쪽에 보이고, 말하는 사람 옆에는 스피커가 떠요. 마이크는 §6[Caps]§r로 켜고 끄는데, 파티 중에는 §6꺼짐 → 파티 음성 → 주변 음성§r 순서로 바뀌어요. 우편함은 §6[Y]§r예요."
+text.en_us = "Make a party and invite friends in the §6[P]§r window. Party members are listed left of the minimap, with a speaker next to whoever is talking. §6[Caps]§r toggles your microphone; in a party it cycles §6off → party voice → nearby voice§r. The mailbox is §6[Y]§r."
