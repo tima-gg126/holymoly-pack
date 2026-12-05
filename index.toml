@@ -151,7 +151,7 @@ hash = "9973f6b5eac2b8363ae7cb5a1daefbca7b27e2170b269df7bf3289b5f774dd0f"
 
 [[files]]
 file = "config/epicclassmod/guide/battle.png"
-hash = "2dec0038288bca09824727a7133a458736c58031a69f1f14616cc257b1c7786e"
+hash = "f1d2995cc9c6ea7562fc59c1bdd4e25390409b21068747307457a5a58a21d530"
 
 [[files]]
 file = "config/epicclassmod/guide/class_quest.png"
@@ -159,7 +159,7 @@ hash = "881181f9394c12bceb23a461ac7e275244d2f03cac33d54a9cf819fd9877098e"
 
 [[files]]
 file = "config/epicclassmod/guide/guide.toml"
-hash = "ffa5d30951fc0cd39c6fcc6d7ce40d6f7ea1c2705d6bffb4b6917f4865880510"
+hash = "7eee6192381634ece8af56136a87c1255ba3e7b17752764d31ce15efe7c1ff0f"
 
 [[files]]
 file = "config/epicclassmod/guide/journal.png"
@@ -191,7 +191,7 @@ hash = "2ca7c9579b9d64cd73327b1e773f62a82e5a0f8369b6f5acf4ead00ce9e97ccd"
 
 [[files]]
 file = "config/epicclassmod/guide/stone.png"
-hash = "4ec86ed3169c71e6c28a724c9f4a5d7077ab22bb6a1af900b06e5c3b9249cc7e"
+hash = "da64fe4fdb84beb8fcfe34426036f1dc70fbab0ead5734534aae7f00fe5f937b"
 
 [[files]]
 file = "config/epicclassmod/guide/sub_quest.png"
@@ -199,7 +199,7 @@ hash = "cab8d323c0d21a26933f072fc6ccd7ff65429c211995dce271f16f220b79c682"
 
 [[files]]
 file = "config/epicclassmod/guide/town.png"
-hash = "9bd323f6bda3d55dea57ff91219ac04e73abf5835ecb077b58fe58fe46b968e4"
+hash = "f43642675841fad74059ba47b8998cf68a87ee2ebabf9237628fb352aadda4db"
 
 [[files]]
 file = "config/epicfight-client.toml"
@@ -411,7 +411,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-1.0.2.jar"
-hash = "12a1694159b9edc879636988ef6f9186e8dfeacd3a5647f729e0fe1760e62893"
+hash = "edba4ea7acb1a7e192b4d69692804d745eaf1114519ae98783c78595d12bcd1c"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"

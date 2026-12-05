@@ -35,8 +35,8 @@ text.en_us = "Drag the skills you've learned onto the skill slots in the §6[K]�
 image = "battle.png"
 title.ko_kr = "전투 모드와 생활 모드 — [X]"
 title.en_us = "Battle and Life Mode — [X]"
-text.ko_kr = "§6[X]§r로 전투 모드와 생활 모드를 바꿔요. 전투 모드에서는 §6[1]~[7]§r로 스킬을 쓰고, §6[왼쪽 Ctrl]§r로 회피, §6[Q]§r로 대상을 고정해요. 채집·건축·낚시는 생활 모드에서 하세요."
-text.en_us = "§6[X]§r switches between battle and life mode. In battle mode §6[1]-[7]§r use your skills, §6[Left Ctrl]§r dodges and §6[Q]§r locks on. Gather, build and fish in life mode."
+text.ko_kr = "§6[X]§r로 전투 모드와 생활 모드를 바꿔요. 전투 모드에서는 §6[1]~[7]§r로 스킬을 쓰고, §6[왼쪽 Ctrl]§r로 회피, §6[Q]§r로 대상을 고정해요. 채집·건축·낚시는 생활 모드에서 하고, 생활 모드에서 §6[G]§r를 누르면 이모트 휠이 열려요."
+text.en_us = "§6[X]§r switches between battle and life mode. In battle mode §6[1]-[7]§r use your skills, §6[Left Ctrl]§r dodges and §6[Q]§r locks on. Gather, build and fish in life mode, where §6[G]§r opens the emote wheel."
 
 [[page]]
 image = "quests.png"
