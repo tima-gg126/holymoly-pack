@@ -1,0 +1,8 @@
+name = "justzoom_forge_3.1.0_MC_1.20.1"
+filename = "justzoom_forge_3.1.0_MC_1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iAiqcykM/versions/sWCSWicx/justzoom_forge_3.1.0_MC_1.20.1.jar"
+hash-format = "sha1"
+hash = "9b421058072bc809457832227d85b7ef268892a2"

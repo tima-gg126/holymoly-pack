@@ -1,14 +1,14 @@
-# 홀리몰리 월드 초보자 가이드 (1.0.1, 2026-12-06) — 쪽마다 큰 그림 하나와 설명이 나와요.
+# 홀리몰리 월드 초보자 가이드 (1.0.3, 2026-12-06) — 쪽마다 큰 그림 하나와 설명이 나와요.
 # 이 파일과 그림은 런처가 업데이트 때마다 새로 받아 덮어써요. 고치려면 work/holymoly/tutorial/ 의 원본을 고치세요.
 #   image  그림. 이 폴더의 PNG 파일 이름이나 리소스 위치. 16:9 틀에 맞추고 넘치는 쪽은 가운데 기준으로 잘라요.
 #   title  제목 한 줄.   text  설명(§6 같은 색 코드 사용 가능).   언어별: text.ko_kr / text.en_us
 
 [[page]]
 image = "menu.png"
-title.ko_kr = "메뉴와 단축키 — [F9]"
-title.en_us = "Menu and Keys — [F9]"
-text.ko_kr = "§6[F9]§r를 누르면 가방, 클래스, 스킬 배치, 모험 수첩, 지도 같은 모든 창이 한 화면에 모여 있어요. 자주 쓰는 키는 화면 왼쪽 위 §6단축키 안내§r에 늘 보이고, §6[F4]§r로 켜고 끌 수 있어요."
-text.en_us = "Press §6[F9]§r for every window in one place: bag, class, skill slots, journal, map. The keys you use most are listed at the top left; §6[F4]§r shows or hides that list."
+title.ko_kr = "메뉴와 단축키 — [Tab]"
+title.en_us = "Menu and Keys — [Tab]"
+text.ko_kr = "§6[Tab]§r를 누르면 가방, 클래스, 스킬 배치, 모험 수첩, 지도 같은 모든 창이 한 화면에 모여 있어요. 자주 쓰는 키는 화면 왼쪽 위 §6단축키 안내§r에 늘 보이고, §6[F4]§r로 켜고 끌 수 있어요."
+text.en_us = "Press §6[Tab]§r for every window in one place: bag, class, skill slots, journal, map. The keys you use most are listed at the top left; §6[F4]§r shows or hides that list."
 
 [[page]]
 image = "stats.png"

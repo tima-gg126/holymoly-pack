@@ -159,7 +159,7 @@ hash = "881181f9394c12bceb23a461ac7e275244d2f03cac33d54a9cf819fd9877098e"
 
 [[files]]
 file = "config/epicclassmod/guide/guide.toml"
-hash = "7eee6192381634ece8af56136a87c1255ba3e7b17752764d31ce15efe7c1ff0f"
+hash = "ae77f6029b183e2c370b06e97f3004f001a57ed673194739219d10bc52f89de9"
 
 [[files]]
 file = "config/epicclassmod/guide/journal.png"
@@ -411,7 +411,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-1.0.3.jar"
-hash = "035cb6bc732eef511d222d04e8048e60aa21d44390b6e2ba9489d46986cd5a1e"
+hash = "baf8e77f8c245cb6d9b5c64c12303d1fc4996797ccd946d0cb477b25058523bc"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -431,6 +431,16 @@ metafile = true
 [[files]]
 file = "mods/journeymap-forge-1-20-1-6-0-7.pw.toml"
 hash = "a4358315998f1c7c713f6ac5adcea82fc7839694d808b8b1cfba6b58180bc385"
+metafile = true
+
+[[files]]
+file = "mods/justzoom-forge-3-1-0-mc-1-20-1.pw.toml"
+hash = "0e116b8a5a443aa739c607bf185a96ba39dca06750f087330bbf9a148dcc0907"
+metafile = true
+
+[[files]]
+file = "mods/konkrete-forge-1-8-0-mc-1-20-1-20-1.pw.toml"
+hash = "1a8019a634dc4d687573d27202029c1fc3c96a040a250021558dcdd60f3dcb34"
 metafile = true
 
 [[files]]
@@ -525,7 +535,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "22da27f678b066c4baf2f15929044498b3e160c4b1511adb1b8267d4c60ba570"
+hash = "8f97deddf52d0bc598bb3ece7728dda3ba068f8b112d4a0bb03530b5f0d8e9d8"
 preserve = true
 
 [[files]]
