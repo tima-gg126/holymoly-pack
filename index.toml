@@ -159,7 +159,7 @@ hash = "881181f9394c12bceb23a461ac7e275244d2f03cac33d54a9cf819fd9877098e"
 
 [[files]]
 file = "config/epicclassmod/guide/guide.toml"
-hash = "ae77f6029b183e2c370b06e97f3004f001a57ed673194739219d10bc52f89de9"
+hash = "d05bd167b0b0b97216e866938f422bb42891f7a7f39e1882ae3e5d9110b7085d"
 
 [[files]]
 file = "config/epicclassmod/guide/journal.png"
@@ -167,7 +167,7 @@ hash = "f424109f1745c13ce2366acb2180ad9cad2b520d997212878c0c128f4d09c699"
 
 [[files]]
 file = "config/epicclassmod/guide/menu.png"
-hash = "f65e742424517a3e104d39b5948ad29c3e7392b528283460778e1efdbed98965"
+hash = "078f9d9c7dd16f261e99b8ea1abf4e8bb154fc822a9bc3ae5458e5c4af272846"
 
 [[files]]
 file = "config/epicclassmod/guide/party.png"
@@ -410,8 +410,8 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-1.0.4.jar"
-hash = "3d62addc5c41cdfe2949c067c90c381a488fb8e2e2ea120b182f8d1132f65222"
+file = "mods/holymoly-rise-companion-1.0.5.jar"
+hash = "68be9ba92c68ddc2b7480a7787460dbcd6c3cb301f80a60a790efdd3e52b1148"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -535,7 +535,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8f97deddf52d0bc598bb3ece7728dda3ba068f8b112d4a0bb03530b5f0d8e9d8"
+hash = "b4b688d9c6c2cc69313572f059726410e9ff7b5c5b74c303db72bbbee0098485"
 preserve = true
 
 [[files]]

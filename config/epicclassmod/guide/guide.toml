@@ -5,10 +5,10 @@
 
 [[page]]
 image = "menu.png"
-title.ko_kr = "메뉴와 단축키 — [Tab]"
-title.en_us = "Menu and Keys — [Tab]"
-text.ko_kr = "§6[Tab]§r를 누르면 가방, 클래스, 스킬 배치, 모험 수첩, 지도 같은 모든 창이 한 화면에 모여 있어요. 자주 쓰는 키는 화면 왼쪽 위 §6단축키 안내§r에 늘 보이고, §6[F4]§r로 켜고 끌 수 있어요."
-text.en_us = "Press §6[Tab]§r for every window in one place: bag, class, skill slots, journal, map. The keys you use most are listed at the top left; §6[F4]§r shows or hides that list."
+title.ko_kr = "메뉴와 단축키 — [E]"
+title.en_us = "Menu and Keys — [E]"
+text.ko_kr = "§6[E]§r를 누르면 가방, 클래스, 스킬 배치, 모험 수첩, 지도 같은 모든 창이 한 화면에 모여 있어요. 자주 쓰는 키는 화면 왼쪽 위 §6단축키 안내§r에 늘 보이고, §6[F4]§r로 켜고 끌 수 있어요."
+text.en_us = "Press §6[E]§r for every window in one place: bag, class, skill slots, journal, map. The keys you use most are listed at the top left; §6[F4]§r shows or hides that list."
 
 [[page]]
 image = "stats.png"
