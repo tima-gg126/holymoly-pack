@@ -410,8 +410,8 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-rise-companion-1.0.9.jar"
-hash = "bf2b57e9eea51705208302a5f94cc8282eae3e3f014154a45c62625e75772de4"
+file = "mods/holymoly-rise-companion-1.0.10.jar"
+hash = "16759463678d8c8aca0bef34eb0f8f35e0408c47693b2df662180c9a1d900815"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
