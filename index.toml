@@ -426,7 +426,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-1.0.11.jar"
-hash = "5c92f90e4f7a8930dea23fc34d38b3096b54abf8adc5650bc3b77961511afaba"
+hash = "27110bdac038c365e803a4ab88a45f3fdc94fe97da4c274c63970445a0a43aa1"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -550,7 +550,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "ccc453544cef50d95d6f650ec38adef5a6df9a922c3537a802a947fa023d3150"
+hash = "4ff169d6499c96eeccbc2b3ccbfa82edbe0735db55aca888b87ac252a4cc8b01"
 preserve = true
 
 [[files]]
