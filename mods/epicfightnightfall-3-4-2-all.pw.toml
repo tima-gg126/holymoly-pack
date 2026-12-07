@@ -1,0 +1,8 @@
+name = "EpicFightNightfall-3.4.2-all"
+filename = "EpicFightNightfall-3.4.2-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9015/395/EpicFight%20Nightfall-3.4.2-all.jar"
+hash-format = "sha1"
+hash = "b99cb2c78e94ef8f0071ea88e7002a42051068ae"

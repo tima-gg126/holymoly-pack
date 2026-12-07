@@ -375,8 +375,23 @@ hash = "703260032f4c9a7a16e1e08ca7b0473718a9d979397e94f08a61594d38cb712e"
 metafile = true
 
 [[files]]
+file = "mods/epic-fight-avalon-20-12-6-5.pw.toml"
+hash = "5496f9bd162fcd9fcc834333fb3140c7ba1d95ec43fbf270ca071c35d8caee48"
+metafile = true
+
+[[files]]
+file = "mods/epic-fight-invincible-lib-20-14-8-2-mc1-20-1-forge.pw.toml"
+hash = "536b780a979a34383cd7b226e5bd31f3359fc0a7832831af56a4c7993236b8e4"
+metafile = true
+
+[[files]]
 file = "mods/epicclassmod-3-0-2.pw.toml"
 hash = "9258453975c55c953440171dbbb8f64a514ffde908dc3f0d01cb619a6f6beb1b"
+metafile = true
+
+[[files]]
+file = "mods/epicfightnightfall-3-4-2-all.pw.toml"
+hash = "6e52165b5bbe66e135cf30bb152333ab584a5a145fd5b3c4d8f0f9f4fb0bacf0"
 metafile = true
 
 [[files]]
@@ -411,7 +426,7 @@ metafile = true
 
 [[files]]
 file = "mods/holymoly-rise-companion-1.0.10.jar"
-hash = "16759463678d8c8aca0bef34eb0f8f35e0408c47693b2df662180c9a1d900815"
+hash = "0893adb094a4fa6a90513582c5565dd72def3aecbc3f98e7fab519d8843e8590"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -535,7 +550,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "b4b688d9c6c2cc69313572f059726410e9ff7b5c5b74c303db72bbbee0098485"
+hash = "561de3def7415d2c5f90689d6353fb3d7918e732b7743dcf4401238295af08af"
 preserve = true
 
 [[files]]
