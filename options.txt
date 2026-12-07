@@ -178,6 +178,8 @@ key_key.efn.zansetsu_input_switch:key.keyboard.unknown
 key_key.efn.arts:key.keyboard.unknown
 key_key.efn.angel:key.keyboard.unknown
 key_key.efn.demon:key.keyboard.unknown
+key_key.emotecraft.fastchoose:key.keyboard.unknown
+key_key.emotecraft.stop:key.keyboard.unknown
 tutorialStep:none
 joinedFirstServer:true
 onboardAccessibility:false
