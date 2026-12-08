@@ -434,8 +434,8 @@ file = "mods/holymoly-boss-bgm-1.0.1.jar"
 hash = "2283ddd576a6c3dee778f4abbd299dd9c2d95ef4443ec06d833ba05927f25538"
 
 [[files]]
-file = "mods/holymoly-rise-companion-1.0.11.jar"
-hash = "29aa166d04f5a9cda51c5ad3b2e66196f27f7c233d850f754465047bca90c8b5"
+file = "mods/holymoly-rise-companion-1.0.12.jar"
+hash = "af0b88cde5039cc7e1dd30e9568b2d1bb0a7cc6485f88ecb0b4ca81b5f008030"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -533,6 +533,11 @@ hash = "384febec7207fead5e45b7f02b472ad739b0351d3551413b4bb2d11516f69691"
 metafile = true
 
 [[files]]
+file = "mods/saints-dragons.pw.toml"
+hash = "12468b7bdb8bdcccc3a2170c5aa0b963c7efa7bad74c1bb0f19aa0a786db6b42"
+metafile = true
+
+[[files]]
 file = "mods/savage-and-ravage.pw.toml"
 hash = "860909cca85ed6ced68a70caad8144cf589170d3bd6cfeceac5ed778dfdeb4b9"
 metafile = true
@@ -559,7 +564,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "4ff169d6499c96eeccbc2b3ccbfa82edbe0735db55aca888b87ac252a4cc8b01"
+hash = "45cd8e2193aea4b0cda94d6c15ea9cec697da4934fb487a42fc55d97962567fe"
 preserve = true
 
 [[files]]
