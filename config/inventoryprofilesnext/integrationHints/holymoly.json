@@ -1,0 +1,47 @@
+{
+  "net.minecraft.client.gui.screens.inventory.FurnaceScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.BlastFurnaceScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.SmokerScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.AnvilScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.SmithingScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.GrindstoneScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.StonecutterScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.LoomScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.CartographyTableScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.EnchantmentScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.BrewingStandScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.HopperScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.DispenserScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.MerchantScreen": {
+    "playerSideOnly": true
+  },
+  "net.minecraft.client.gui.screens.inventory.BeaconScreen": {
+    "playerSideOnly": true
+  }
+}
