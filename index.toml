@@ -305,6 +305,11 @@ hash = "7c3a9e17d19db6adee3a4b75685c6a4eca007b94f3cebbe40b50d0245c70aadc"
 preserve = true
 
 [[files]]
+file = "mods/aaa-particles-forge-1-20-1-2-2-3.pw.toml"
+hash = "87ecf2eb226f41ff7f0868dfb011d09c1a70691c0fee2a1e4c9fcfb06a5fadb2"
+metafile = true
+
+[[files]]
 file = "mods/accents-forge-1-20-1-1-1-1.pw.toml"
 hash = "4d02ee5dd2ecc64e076fe08b7a3585750cdbbd4c7bf5b6a0af91c5f46d06eee5"
 metafile = true
@@ -425,12 +430,12 @@ hash = "12b0afcc4aff7ae1bf7c201907969003a5b8317fa265afd73c9e8185948a0d0f"
 metafile = true
 
 [[files]]
-file = "mods/holymoly-boss-bgm-1.0.0.jar"
-hash = "5eabb405d845551100408d0e9cf9b368f53ba2bd49f4ee3568870342f848a889"
+file = "mods/holymoly-boss-bgm-1.0.1.jar"
+hash = "2283ddd576a6c3dee778f4abbd299dd9c2d95ef4443ec06d833ba05927f25538"
 
 [[files]]
 file = "mods/holymoly-rise-companion-1.0.11.jar"
-hash = "d8ed723be84f810efaaa9a3adda1b370f6d5d93c24dc9db25ee5e15a4df3d1d1"
+hash = "46cf98f8a6599dde5137d51b4e5accdd742d7c05e7100feccdbe3f7b507fc0b5"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
