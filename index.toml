@@ -438,8 +438,8 @@ file = "mods/holymoly-boss-bgm-1.0.1.jar"
 hash = "2283ddd576a6c3dee778f4abbd299dd9c2d95ef4443ec06d833ba05927f25538"
 
 [[files]]
-file = "mods/holymoly-rise-companion-1.0.15.jar"
-hash = "8cab9917319de00311457bb3df2146179c61eedd5687feb89796289efd9ecad7"
+file = "mods/holymoly-rise-companion-1.0.16.jar"
+hash = "89c36322e8e024705199cf52d2485a9d5067fcda7ce5267881959d51d583e225"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
