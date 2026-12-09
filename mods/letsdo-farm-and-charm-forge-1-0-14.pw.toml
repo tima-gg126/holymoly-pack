@@ -1,0 +1,8 @@
+name = "letsdo-farm_and_charm-forge-1.0.14"
+filename = "letsdo-farm_and_charm-forge-1.0.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HJetCzWo/versions/9fzY3YV6/letsdo-farm_and_charm-forge-1.0.14.jar"
+hash-format = "sha1"
+hash = "4db017c18fff8356e1aa5f0e9c683f1af30bec2b"

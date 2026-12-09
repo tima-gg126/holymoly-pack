@@ -438,8 +438,8 @@ file = "mods/holymoly-boss-bgm-1.0.1.jar"
 hash = "2283ddd576a6c3dee778f4abbd299dd9c2d95ef4443ec06d833ba05927f25538"
 
 [[files]]
-file = "mods/holymoly-rise-companion-1.0.16.jar"
-hash = "89c36322e8e024705199cf52d2485a9d5067fcda7ce5267881959d51d583e225"
+file = "mods/holymoly-rise-companion-1.0.18.jar"
+hash = "278fc7b255946f15df01ac5e4053bc2b367249c809eac1dc5dcd030fa858d4be"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
@@ -479,6 +479,11 @@ metafile = true
 [[files]]
 file = "mods/l-enders-cataclysm-3-31.pw.toml"
 hash = "4d5caa051d93f33a617ca2782348a45163f2e129edf2c2aeb69c1e5a6e6a7d8d"
+metafile = true
+
+[[files]]
+file = "mods/letsdo-farm-and-charm-forge-1-0-14.pw.toml"
+hash = "b002aaba61f7f7b4343622ad58abf810fca3936bd0f9af6e572e2282487bf112"
 metafile = true
 
 [[files]]
@@ -562,13 +567,18 @@ hash = "65866a4bb4bee3807164bb05f62bd5d52f234cf0bc29b46b8187081333b32b73"
 metafile = true
 
 [[files]]
+file = "mods/tacz-forge-1-20-1-1-2-0-hotfix2.pw.toml"
+hash = "83da41508cbdde46497eede6a429b73218132492936abad67ea746d135c253db"
+metafile = true
+
+[[files]]
 file = "mods/voicechat-forge-1-20-1-2-6-22.pw.toml"
 hash = "a139ac8b737251b2120334c1d549ea034266ef1a0a4e5ffa746f52d54ddb62ba"
 metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "45cd8e2193aea4b0cda94d6c15ea9cec697da4934fb487a42fc55d97962567fe"
+hash = "de50c70aff73bb82c4bc7c57f78200b7f2db9d4da89383c4083e00385c4ca91a"
 preserve = true
 
 [[files]]
