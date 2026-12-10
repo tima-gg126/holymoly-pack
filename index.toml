@@ -442,8 +442,8 @@ file = "mods/holymoly-crops-1.0.0.jar"
 hash = "2e610d5f5da664a640a851bec8f66a5b24a3d96fac93059daa335d823e45bf4f"
 
 [[files]]
-file = "mods/holymoly-rise-companion-1.0.20.jar"
-hash = "449485a2ea47577a024b8067f936ebc383a7c7e370c9cbaae999d4e910bfff28"
+file = "mods/holymoly-rise-companion-1.0.21.jar"
+hash = "3cc394071b1e8a9b2216aba9129acd4e8fdb831da66fbe7a2a5928262a943985"
 
 [[files]]
 file = "mods/illager-invasion.pw.toml"
